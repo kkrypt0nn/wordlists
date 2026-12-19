@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   label_sync:
-    uses: kkrypt0nn/actions/.github/workflows/label_sync.yaml@764909eeff7c880e26da91d6f31a208fdb45d57b # v0.2.0
+    uses: kkrypt0nn/actions/.github/workflows/label_sync.yaml@df1c263102868d9e463527f39bec093850ae882a # v0.3.0
