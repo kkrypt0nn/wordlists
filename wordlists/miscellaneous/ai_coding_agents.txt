@@ -1,0 +1,34 @@
+agent
+agentic
+ai agent
+autonomous agent
+coding agent
+multi-agent
+orchestration
+sub-agent
+prompt
+system prompt
+tool call
+function calling
+mcp
+model context protocol
+sandbox
+isolated environment
+virtual machine
+claude code
+claude
+codex
+cursor
+opencode
+copilot
+gemini cli
+aider
+devin
+llm
+large language model
+token
+context window
+hallucination
+guardrails
+eval
+benchmark
